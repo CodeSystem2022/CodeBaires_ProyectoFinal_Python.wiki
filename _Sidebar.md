@@ -8,6 +8,8 @@
 
 :star: [Librería: Pillow](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/Librer%C3%ADa:-Pillow)
 
+:star: [Cómo ejecutar el proyecto](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/C%C3%B3mo-ejecutar-el-proyecto)
+
 :star: [RoadMap](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/Roadmap)
 
 :star: [MC UTN By CodeBaires Login](https://github.com/CodeSystem2022/CodeBaires_ProyectoFinal_Python/wiki/MC-UTN-By-CodeBaires---Login)
