@@ -12,5 +12,3 @@ Librerías:
 - Tkinter (Para realizar la interfaz gráfica o GUI)
 - PIL (Pillow) (para abrir, manipular y guardar distintos formatos de imágenes)
 - Sqlite3 (Para acceder a una base de datos SQLite)
-
-[Video Explicativo del Proyecto](https://drive.google.com/file/d/14q_UOz-0zGowHrkGiSyVIi7G3Z7FMXie/view?usp=sharing)
